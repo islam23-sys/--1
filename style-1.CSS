@@ -14,7 +14,7 @@ body {
 	align-items: center;
 	padding: 20px;
 }
-.header > .nav-menu > ul {
+.header > .nav_menu > ul {
 	list-style: none;
 	display: flex;
 	width: 330px;
@@ -35,7 +35,7 @@ body {
 	background-color: #F1F1F2;
 	width: 50%;
 }
-.top > .image-block, .bottom > .image-block {
+.image-block {
 	width: 50%;
 }
 .text-block {
@@ -70,7 +70,7 @@ body {
 	width: 100%;
 	display: block;
 }
-.bottom .text-block > .centered > span > button {
+.text-block > .centered > span > button {
 	width: 100%;
 	background-color: Lightgray;
 	border-radius: 3px;
