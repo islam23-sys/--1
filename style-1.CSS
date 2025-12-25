@@ -27,7 +27,7 @@ body {
 	padding: 8px;
 	border-radius: 3px;
 }
-.find_of_gift > .top, .find_of_gift > .bottom{
+.main__container > .top, .main__container > .bottom{
 	display: flex;
 }
 
