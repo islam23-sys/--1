@@ -1,0 +1,210 @@
+* {
+	box-sizing: border-box;
+	font-family: 'Gilroy';
+}
+body {
+	margin: 0px;
+	padding: 0px;
+}
+.header {
+	width: 90%;
+	margin: auto;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px;
+}
+.header > .nav-menu > ul {
+	list-style: none;
+	display: flex;
+	width: 330px;
+	justify-content: space-between;
+}
+.header > .button > button {
+	border: 1px solid orange;
+	background-color: Lightgray;
+	color: orange;
+	padding: 8px;
+	border-radius: 3px;
+}
+.find_of_gift > .top, .find_of_gift > .bottom{
+	display: flex;
+}
+
+.top > .text-block, .bottom > .text-block {
+	background-color: #F1F1F2;
+	width: 50%;
+}
+.top > .image-block, .bottom > .image-block {
+	width: 50%;
+}
+.text-block {
+	padding-bottom: 50px;
+}
+.centered {
+	width: 435px;
+	margin: auto;
+}
+.text-block > .centered >.bold-text {
+	font-size: 56px;
+	font-weight: bolder;
+}
+.text-block > .centered > .regular_text {
+	font-size: 20px;
+	font-weight: 400;
+}
+.text-block > .centered > span {
+	display: block;
+	width: 200px;
+	padding-top: 30px;
+}
+.text-block > .centered > span > button {
+	width: 100%;
+	background-color: orange;
+	border-radius: 3px;
+	color: #fff;
+	border: none;
+	padding: 8px;
+}
+.image-block > img {
+	width: 100%;
+	display: block;
+}
+.bottom .text-block > .centered > span > button {
+	width: 100%;
+	background-color: Lightgray;
+	border-radius: 3px;
+	color: orange;
+	border: none;
+	padding: 8px;
+}
+.title-section, .our-best-blog > .title-section{
+	text-align: center;
+}
+section {
+	margin-top: 50px;
+}
+.cards {
+	width: 80%;
+	margin: auto;
+	display: flex;
+	justify-content: space-between;
+}
+.card {
+	width: 270px;
+	box-shadow: 5px 6px 20px 0px gray;
+	margin-top: 50px;
+}
+.cards > .card > .card-image > img {
+	width: 100%;
+}
+.cards > .card > .card-title > p {
+	font-size: 20px;
+	font-weight: 400;
+	padding-left: 10px;
+}
+.cards > .card > .card-button {
+	width: 150px;
+	margin-top: 50px;
+	padding-top: 20px;
+}
+.cards > .card > .card-button > button {
+	border: none;
+	width: 60%;
+	font-family: "Roboto", sans-serif;
+	background-color: #fff;
+}
+.orange-bg {
+	background-color: #F7941E;
+	margin-top: 100px;
+}
+.section-container {
+	width: 80%;
+	margin: auto;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.section-container > .text-block {
+	margin-top: 40px;
+}
+.section-container > .text-block > span {
+	font-size: 36px;
+	display: block;
+	font-weight: bolder;
+}
+.section-container > .text-block > p {
+	font-size: 32px;
+}
+.section-container > .buttons {
+	width: 410px;
+	display: flex;
+	justify-content: space-between;
+}
+.section-container > .buttons > .btn-black {
+	width: 200px;
+	background-color: black;
+	color: #fff;
+	border: none;
+	padding: 10px;
+	border-radius: 5px;
+}
+.section-container > .buttons > .btn-orange {
+	width: 200px;
+	background-color: #F7941E;
+	color: black;
+	border: 1px solid black;
+	padding: 10px;
+	border-radius: 5px;
+}
+.big-card {
+	width: 1170px;
+	display: flex;
+	margin: auto;
+}
+.our-best-blog > .big-card > .image-left {
+	width: 400px;
+}
+.our-best-blog > .big-card > .image-left > img{
+	width: 100%;
+	display: block;
+}
+.left-text {
+	background-color: black;
+	flex: 1;
+}
+.text-wrapper {
+	width: 495px;
+	margin: auto;
+	color: #fff;
+}
+.small-text {
+	font-size: 14px;
+}
+.big-text {
+	font-size: 48px;
+	font-weight: 400px;
+}
+.text-bottom {
+	font-size: 18px;
+	font-weight: 400;
+	margin-top: 70px;
+}
+.small-cards {
+	width: 1170px;
+	margin: 40px auto;
+	display: flex;
+	justify-content: space-between;
+}
+.left-card, .right-card {
+	background-color: #f5f5f5;
+	width: 49%;
+	padding: 10px; 
+}
+.left-card > .bold-text, .right-card > .bold-text {
+	font-size: 24px;
+	font-weight: bolder;
+}
+.bold {
+	padding-top: 30px;
+}
