@@ -6,7 +6,7 @@ body {
 	margin: 0px;
 	padding: 0px;
 }
-.header {
+.header__content {
 	width: 90%;
 	margin: auto;
 	display: flex;
@@ -14,13 +14,13 @@ body {
 	align-items: center;
 	padding: 20px;
 }
-.header > .nav_menu > ul {
+.header__content > .nav_menu > ul {
 	list-style: none;
 	display: flex;
 	width: 330px;
 	justify-content: space-between;
 }
-.header > .button > button {
+.header__content > .button > button {
 	border: 1px solid orange;
 	background-color: Lightgray;
 	color: orange;
